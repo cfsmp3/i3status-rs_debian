@@ -1,0 +1,12 @@
+# The volume and mute state of the default microphone, as the X11 bar's
+# opt-in microphone blocklet shows them. A click opens the sound settings;
+# the wheel changes the volume and a right click mutes, as on the volume
+# block.
+[[block]]
+id = "microphone"
+block = "sound"
+driver = "pulseaudio"
+device_kind = "source"
+[[block.click]]
+button = "left"
+cmd = "regolith-control-center sound"

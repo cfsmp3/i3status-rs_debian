@@ -1,0 +1,11 @@
+# A button that opens the application launcher, as the X11 bar's opt-in
+# app-launcher blocklet does
+[[block]]
+id = "app-launcher"
+block = "custom"
+command = "true"
+interval = "once"
+format = " \uf0c9 "
+[[block.click]]
+button = "left"
+cmd = "ilia -p apps"

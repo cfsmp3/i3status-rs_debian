@@ -1,0 +1,9 @@
+# The title of the focused window, as the X11 bar's opt-in
+# focused-window-name blocklet shows it. Hidden when no window has focus.
+[[block]]
+id = "focused-window-name"
+block = "focused_window"
+driver = "sway_ipc"
+[block.format]
+full = " $title.str(max_w:40) |"
+short = " $title.str(max_w:10) |"

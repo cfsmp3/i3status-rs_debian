@@ -1,0 +1,9 @@
+# The Tailscale IPv4 address while Tailscale is connected, as the X11 bar's
+# opt-in tailscale blocklet shows it
+[[block]]
+id = "tailscale"
+block = "custom"
+command = "command -v tailscale > /dev/null && LC_ALL=C tailscale ip --1 2> /dev/null"
+hide_when_empty = true
+interval = 30
+format = " \uf0ac $text "

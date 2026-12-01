@@ -1,0 +1,15 @@
+# The number of package updates, as the X11 bar's opt-in updates blocklet
+# shows it, in the critical colour when a security update is among them.
+# Hidden when there is none. A click opens Software Updater.
+[[block]]
+id = "updates"
+block = "packages"
+package_manager = ["apt"]
+interval = 3600
+format = " $icon $apt.eng(w:1) "
+format_singular = " $icon $apt.eng(w:1) "
+format_up_to_date = ""
+critical_updates_regex = "-security"
+[[block.click]]
+button = "left"
+cmd = "update-manager"

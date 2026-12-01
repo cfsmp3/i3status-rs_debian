@@ -1,0 +1,14 @@
+# The name and signal of the Wi-Fi network, as the X11 bar's opt-in wifi
+# blocklet shows the name. A click opens the Wi-Fi settings. Hidden without
+# a wireless device.
+[[block]]
+id = "wifi"
+block = "net"
+device = "^wl"
+format = " $icon {$ssid $signal_strength|} "
+inactive_format = ""
+missing_format = ""
+interval = 5
+[[block.click]]
+button = "left"
+cmd = "regolith-control-center wifi"

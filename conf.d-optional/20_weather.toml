@@ -1,0 +1,12 @@
+# A one-line weather report from wttr.in for the location it finds, as the
+# X11 bar's opt-in weather blocklet shows it, refreshed every hour. A click
+# opens the full report. Hidden while wttr.in can't be reached.
+[[block]]
+id = "weather"
+block = "custom"
+command = "curl -sS --fail --max-time 10 'https://wttr.in/?format=1' | grep -v -i -E '^[[:space:]]*<|Unknown location'"
+hide_when_empty = true
+interval = 3600
+[[block.click]]
+button = "left"
+cmd = "xdg-open https://wttr.in/"
